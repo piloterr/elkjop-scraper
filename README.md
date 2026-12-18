@@ -9,14 +9,14 @@
 The **Piloterr Elkjop Scraper API** lets you extract public data from Elkjop as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **Elkjop Product API** — Product detail from Elgiganten Denmark, Elgiganten Sweden, or Elkjøp Norway.
-- **Elkjop Search API** — Search Elgiganten Denmark, Elgiganten Sweden, or Elkjøp Norway.
+- **Elkjop Search API** — Elkjop search API: search products on Elgiganten Denmark, Elgiganten Sweden or Elkjøp Norway by keyword or URL, with prices in DKK, SEK or NOK.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [Elkjop Product API](#elkjop-product-api) | `/v2/elkjop/product` | 100 | Product detail from Elgiganten Denmark, Elgiganten Sweden, or Elkjøp Norway. query is the full product URL. The price stays in DKK, SEK, or NOK. |
-| [Elkjop Search API](#elkjop-search-api) | `/v2/elkjop/search` | 100 | Search Elgiganten Denmark, Elgiganten Sweden, or Elkjøp Norway. query is a product keyword such as hovedtelefoner, or a full search URL. region is dk, se, or no and defaults to dk. page starts at 1. Prices stay in DKK, SEK, or NOK. |
+| [Elkjop Search API](#elkjop-search-api) | `/v2/elkjop/search` | 100 | Elkjop search API |
 
 ## Table of contents
 
@@ -157,7 +157,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Elkjop Search API
 
-Search Elgiganten Denmark, Elgiganten Sweden, or Elkjøp Norway. query is a product keyword such as hovedtelefoner, or a full search URL. region is dk, se, or no and defaults to dk. page starts at 1. Prices stay in DKK, SEK, or NOK.
+Elkjop search API: search products on Elgiganten Denmark, Elgiganten Sweden or Elkjøp Norway by keyword or URL, with prices in DKK, SEK or NOK.
 
 `GET | POST https://api.piloterr.com/v2/elkjop/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
